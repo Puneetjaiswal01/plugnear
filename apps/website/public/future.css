@@ -1,26 +1,26 @@
 /* PlugNear's original visual system. Scoped to the public homepage. */
 .future-home {
-  --paper: #f5f7ef;
-  --ink: #253d23;
-  --line: #d5dfcd;
+  --paper: #fafaf5;
+  --ink: #142238;
+  --line: #dce3e7;
   background: var(--paper);
 }
 .future-home .announcement {
-  background: #253d23;
+  background: #142238;
   min-height: 36px;
 }
 .future-home .header {
   height: 82px;
   margin-top: 20px;
   padding: 0 25px;
-  border: 1px solid #d5dfcd;
+  border: 1px solid #dce3e7;
   border-radius: 48px;
   background: #ffffffed;
   position: relative;
   z-index: 10;
 }
 .future-home .nav-cta {
-  background: #253d23;
+  background: #142238;
   border-radius: 30px;
   padding: 13px 18px;
   color: #fff;
@@ -38,14 +38,14 @@
   font-weight: 650;
 }
 .future-home .hero .eyebrow {
-  color: #4f634c;
+  color: #526174;
   font-size: 9px;
   letter-spacing: 1.4px;
   margin-bottom: 25px;
 }
 .future-home .hero .underline {
   background: none;
-  color: #284a27;
+  color: #2449eb;
 }
 .future-home .hero .underline::after {
   display: none;
@@ -74,7 +74,7 @@
 }
 .vehicle-strip > span {
   font: 9px/1.7 monospace;
-  color: #4f634c;
+  color: #526174;
   letter-spacing: 1px;
 }
 .vehicle-strip > div {
@@ -87,26 +87,26 @@
   display: none;
 }
 .future-home .offerings {
-  background: #253d23;
+  background: #142238;
   color: #f5f7fa;
   border-radius: 28px;
   padding: 65px 45px;
   margin-top: 12px;
 }
 .future-home .offerings > .eyebrow {
-  color: #cce5b3;
+  color: #d4f54a;
 }
 .future-home .offerings-intro,
 .future-home .offerings-note {
-  color: #d4dfca;
+  color: #c3cdda;
 }
 .future-home .offerings-grid {
   gap: 16px;
 }
 .future-home .offerings-grid > a {
-  background: #304a2d;
+  background: #1b2b40;
   color: #f5f7fa;
-  border: 1px solid #53684a;
+  border: 1px solid #36465b;
   border-radius: 18px;
   transition:
     transform 0.2s,
@@ -114,15 +114,15 @@
 }
 .future-home .offerings-grid > a:hover {
   transform: translateY(-4px);
-  border-color: #cce5b3;
+  border-color: #d4f54a;
 }
 .future-home .offerings-grid > a span,
 .future-home .offerings-grid > a strong {
-  color: #cce5b3;
+  color: #d4f54a;
 }
 .future-home .offerings-grid > a p,
 .future-home .offerings-grid > a small {
-  color: #d4dfca;
+  color: #c3cdda;
 }
 .future-home .how {
   padding-top: 100px;
@@ -132,7 +132,7 @@
 }
 .future-home .charging-steps article {
   background: #fff;
-  border: 1px solid #d5dfcd;
+  border: 1px solid #dce3e7;
   border-radius: 18px;
   padding: 24px 20px;
 }
@@ -145,24 +145,24 @@
   letter-spacing: -0.7px;
 }
 .future-home .host-band {
-  background: #cce5b3;
+  background: #d4f54a;
 }
 .future-home .host-poster {
   border-radius: 20px;
-  box-shadow: 14px 16px 0 #a6c78c;
+  box-shadow: 14px 16px 0 #bed837;
 }
 .future-home .hosting-guide-cards article {
   background: #fff;
-  border-color: #d5dfcd;
+  border-color: #dce3e7;
   border-radius: 18px;
 }
 .future-home .fleet-priorities {
-  background: #e8efdf;
+  background: #eef1ff;
   border-radius: 22px;
 }
 .future-home .trust {
-  border-top: 1px solid #d5dfcd;
-  border-bottom: 1px solid #d5dfcd;
+  border-top: 1px solid #dce3e7;
+  border-bottom: 1px solid #dce3e7;
 }
 .future-home .stage-note {
   color: #49594e;
@@ -173,7 +173,7 @@
 }
 .future-home a:focus-visible,
 .future-home button:focus-visible {
-  outline: 3px solid #284a27;
+  outline: 3px solid #2449eb;
   outline-offset: 5px;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -256,7 +256,7 @@
   }
 
   .future-home .host-poster {
-    box-shadow: 8px 10px 0 #a6c78c;
+    box-shadow: 8px 10px 0 #bed837;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -328,7 +328,7 @@
 .vehicle-types svg {
   width: 25px;
   height: 25px;
-  color: #284a27;
+  color: #2449eb;
   stroke-width: 1.5;
 }
 @media (max-width: 1100px) {
@@ -354,8 +354,8 @@
 /* Neighbourhood green: shared with the app and dashboard. */
 .future-home .hero {
   position: relative;
-  background: #cbe4b0;
-  border: 1px solid #bdd59f;
+  background: #edf1ff;
+  border: 1px solid #d6dff7;
   border-radius: 30px;
   margin-top: 24px;
   padding: 54px 46px;
@@ -368,8 +368,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(#5273420a 1px, transparent 1px),
-    linear-gradient(90deg, #5273420a 1px, transparent 1px);
+    linear-gradient(#2449eb0a 1px, transparent 1px),
+    linear-gradient(90deg, #2449eb0a 1px, transparent 1px);
   background-size: 38px 38px;
   pointer-events: none;
   z-index: -1;
@@ -378,20 +378,20 @@
   font-size: clamp(42px, 4.6vw, 65px);
   font-weight: 500;
   letter-spacing: -0.055em;
-  color: #253d23;
+  color: #142238;
 }
 .future-home .hero .underline {
-  color: #253d23;
+  color: #142238;
 }
 .future-home .hero .eyebrow {
   font-size: 11px;
   letter-spacing: 1.2px;
-  color: #405b34;
+  color: #3f5269;
 }
 .future-home .hero-description {
   font-size: 17px;
   line-height: 1.75;
-  color: #465f3c;
+  color: #4e6274;
 }
 .future-home .hero .button {
   border-radius: 9px;
@@ -400,13 +400,13 @@
   gap: 10px;
 }
 .future-home .hero .secondary {
-  background: #e8f2db;
-  border: 1px solid #7a9569;
-  color: #253d23;
+  background: #fafaf5;
+  border: 1px solid #aebbe9;
+  color: #142238;
 }
 .future-home .hero-note {
   font-size: 13px;
-  color: #465f3c;
+  color: #4e6274;
 }
 .future-home .hero .business-entry {
   font-size: 14px;
@@ -433,7 +433,7 @@
   height: 7px;
   width: 140%;
   left: -20%;
-  background: #a9cc8c88;
+  background: #b5c4ee66;
   top: 25%;
 }
 .map-backdrop i:nth-child(2) {
@@ -451,12 +451,12 @@
   width: 43px;
   height: 48px;
   border-radius: 50% 50% 50% 6px;
-  background: #f4f9eb;
-  border: 1px solid #8eac7b;
-  color: #527342;
+  background: #fafaf5;
+  border: 1px solid #b5c4ee;
+  color: #2449eb;
   font-size: 25px;
   transform: rotate(22deg);
-  box-shadow: 0 5px 20px #284a2712;
+  box-shadow: 0 5px 20px #2449eb12;
 }
 .pin-a {
   top: 32%;
@@ -475,15 +475,15 @@
   flex-shrink: 0;
   width: 272px;
   height: 516px;
-  border: 7px solid #253d23;
+  border: 7px solid #142238;
   border-radius: 44px;
   background: #fbfcf6;
-  box-shadow: 8px 20px 38px #253d2322;
+  box-shadow: 8px 20px 38px #14223822;
   transform: rotate(9deg);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  color: #253d23;
+  color: #142238;
 }
 .phone-status {
   display: flex;
@@ -499,7 +499,7 @@
   width: 105px;
   height: 17px;
   border-radius: 0 0 12px 12px;
-  background: #253d23;
+  background: #142238;
 }
 .phone-brand {
   font-size: 20px;
@@ -520,7 +520,7 @@
 .phone-search {
   margin: 0 13px 10px;
   padding: 12px 9px;
-  border: 1px solid #dfe6d6;
+  border: 1px solid #dce3e7;
   border-radius: 9px;
   background: #fff;
   font-size: 10px;
@@ -528,7 +528,7 @@
   justify-content: space-between;
   align-items: center;
   gap: 7px;
-  box-shadow: 0 4px 9px #253d2305;
+  box-shadow: 0 4px 9px #14223805;
 }
 .phone-search span {
   font-size: 16px;
@@ -537,7 +537,7 @@
   position: relative;
   flex: 1;
   min-height: 130px;
-  background: #eef0e6;
+  background: #f0f2ec;
   background-image:
     linear-gradient(
       34deg,
@@ -569,7 +569,7 @@
   left: 80px;
   width: 105px;
   height: 55px;
-  background: #cce0b9;
+  background: #e2edab;
   border-radius: 18px;
   transform: rotate(-19deg);
 }
@@ -579,12 +579,12 @@
   place-items: center;
   width: 24px;
   height: 24px;
-  background: #42643a;
+  background: #2449eb;
   border: 3px solid #fff;
   border-radius: 50%;
   color: #fff;
   font-size: 20px;
-  box-shadow: 0 2px 6px #253d2320;
+  box-shadow: 0 2px 6px #14223820;
 }
 .phone-map-pin.one {
   left: 59px;
@@ -620,11 +620,11 @@
   border: 1px solid #e0e6d8;
   border-radius: 11px;
   background: #fff;
-  box-shadow: 0 5px 9px #253d2306;
+  box-shadow: 0 5px 9px #14223806;
 }
 .phone-plug {
   align-self: flex-start;
-  background: #e8efdf;
+  background: #eef1ff;
   border-radius: 5px;
   padding: 0 6px;
   font-size: 24px;
@@ -664,29 +664,18 @@
   right: 0;
   text-align: center;
   font: 11px/1.6 monospace;
-  color: #465f3c;
+  color: #4e6274;
   letter-spacing: 0.3px;
 }
-.logo img {
-  object-fit: contain;
-  object-position: left center;
-}
-.future-home .header .logo img {
-  width: 173px;
-  height: 42px;
-}
-.future-home .footer-top .logo img {
-  width: 190px;
-  height: 48px;
-}
+
 .future-home .offerings {
-  background: #253d23;
+  background: #142238;
 }
 .future-home .host-band {
-  background: #dcebc9;
+  background: #eef1ff;
 }
 .future-home .closing {
-  background: #253d23;
+  background: #142238;
 }
 .future-home .header {
   border-radius: 15px;
@@ -695,7 +684,7 @@
   border-radius: 9px;
 }
 .future-home .hero .note-icon {
-  background: #e5f1d6;
+  background: #d4f54a;
 }
 @media (max-width: 1100px) {
   .future-home .hero {
@@ -790,11 +779,50 @@
   .phone-map {
     min-height: 100px;
   }
-  .future-home .header .logo img {
-    width: 140px;
-    height: 38px;
-  }
+
   .future-home .hero .business-entry {
     margin-top: 18px;
   }
+}
+
+/* Keep the established blue/neon brand in the refreshed layout. */
+.future-home .hero {
+  background:
+    radial-gradient(ellipse at 90% 95%, #d4f54a40, transparent 55%), #edf1ff;
+}
+.future-home .hero .underline {
+  color: #2449eb;
+}
+.future-home .hero .secondary {
+  background: #d4f54a;
+  border-color: #bfd738;
+  color: #142238;
+}
+.future-home .host-band {
+  background: #d4f54a;
+}
+.future-home .hero .note-icon {
+  background: #d4f54a;
+}
+.phone-brand {
+  position: relative;
+  height: 44px;
+  min-height: 44px;
+  overflow: hidden;
+  padding: 0;
+  margin: 2px 17px 0;
+}
+.phone-brand img {
+  position: absolute;
+  width: 143px;
+  height: auto;
+  left: -3px;
+  top: -13px;
+}
+.phone-notch,
+.phone-device {
+  border-color: #142238;
+}
+.phone-notch {
+  background: #142238;
 }

@@ -13,7 +13,7 @@
   margin: 18px 0 0;
 }
 .discovery-heading p {
-  color: #4f634c;
+  color: #526174;
   max-width: 490px;
   line-height: 1.8;
 }
@@ -24,8 +24,8 @@
   align-items: end;
   padding: 28px;
   margin: 32px 0;
-  background: #e8efdf;
-  border: 1px solid #d2dfc8;
+  background: #eef1ff;
+  border: 1px solid #dce2fa;
   border-radius: 22px;
 }
 .discovery-start label {
@@ -41,17 +41,17 @@
   font-size: 16px;
   color: #172925;
   background: #fff;
-  border: 1px solid #a9b99d;
+  border: 1px solid #b5c0d0;
   border-radius: 10px;
   padding: 12px;
 }
 .discovery-start small {
   grid-column: 1/-1;
   line-height: 1.7;
-  color: #4f634c;
+  color: #526174;
 }
 .discovery-start a {
-  color: #284a27;
+  color: #2449eb;
   text-decoration: underline;
 }
 .discovery-facts {
@@ -68,7 +68,7 @@
   width: 26px;
   height: 26px;
   fill: none;
-  stroke: #284a27;
+  stroke: #2449eb;
   stroke-width: 1.7;
 }
 .discovery-facts h3 {
@@ -78,14 +78,14 @@
 .discovery-facts p {
   font-size: 16px;
   line-height: 1.8;
-  color: #4f634c;
+  color: #526174;
 }
 .discovery-start button {
   cursor: pointer;
   font: inherit;
 }
 .discovery-start :focus-visible {
-  outline: 3px solid #284a27;
+  outline: 3px solid #2449eb;
   outline-offset: 4px;
 }
 @media (max-width: 700px) {

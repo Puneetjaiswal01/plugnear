@@ -8,12 +8,12 @@ import {
 } from "react-native";
 import type { ReactNode } from "react";
 export const palette = {
-  ink: "#253d23",
-  green: "#284a27",
-  lime: "#cce5b3",
-  paper: "#f5f7ef",
-  muted: "#53634e",
-  line: "#d5dfcd",
+  ink: "#142238",
+  green: "#2449eb",
+  lime: "#d4f54a",
+  paper: "#fafaf5",
+  muted: "#526174",
+  line: "#dce3e7",
 };
 export function Button({
   children,
@@ -89,7 +89,7 @@ export const s = StyleSheet.create({
     color: palette.ink,
   },
   button: { backgroundColor: palette.green, padding: 16, borderRadius: 12 },
-  quiet: { backgroundColor: "#e8efdf" },
+  quiet: { backgroundColor: "#eef1ff" },
   card: {
     backgroundColor: "#fffefb",
     borderRadius: 22,
@@ -108,7 +108,7 @@ export const s = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 30,
-    backgroundColor: "#e8efdf",
+    backgroundColor: "#eef1ff",
   },
   error: { color: "#9c352c", fontSize: 14, lineHeight: 21 },
 });

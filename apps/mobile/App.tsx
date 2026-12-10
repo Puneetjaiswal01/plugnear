@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import {
+  Image,
   ScrollView,
   Text,
   View,
@@ -121,33 +122,19 @@ export default function App() {
             justifyContent: "space-between",
           }}
         >
-          <View
-            accessibilityLabel="PlugNear"
-            style={{ flexDirection: "row", gap: 9, alignItems: "center" }}
-          >
-            <View
+          <View style={{ width: 180, height: 42, overflow: "hidden" }}>
+            <Image
+              source={require("./assets/brand/logo.png")}
+              accessibilityLabel="PlugNear"
               style={{
-                width: 30,
-                height: 35,
-                borderWidth: 1.8,
-                borderColor: palette.ink,
-                borderRadius: 9,
-                alignItems: "center",
-                justifyContent: "center",
+                width: 184,
+                height: 77,
+                position: "absolute",
+                top: -17,
+                left: -2,
               }}
-            >
-              <Text style={{ color: palette.ink, fontSize: 25 }}>ϟ</Text>
-            </View>
-            <Text
-              style={{
-                color: palette.ink,
-                fontSize: 25,
-                fontWeight: "800",
-                letterSpacing: -1.3,
-              }}
-            >
-              PlugNear
-            </Text>
+              resizeMode="contain"
+            />
           </View>
           <Text style={[s.label, { flexShrink: 1, textAlign: "right" }]}>
             {market === "IN"
@@ -159,7 +146,7 @@ export default function App() {
         </View>
         <View
           style={{
-            backgroundColor: "#e0eccf",
+            backgroundColor: "#eef1ff",
             paddingVertical: 9,
             paddingHorizontal: 22,
           }}
@@ -168,7 +155,7 @@ export default function App() {
             style={{
               fontSize: 12,
               lineHeight: 18,
-              color: "#284a27",
+              color: "#2449eb",
               textAlign: "center",
             }}
           >

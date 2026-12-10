@@ -1,6 +1,6 @@
 .legal-page > .eyebrow {
   margin-top: 40px;
-  color: #284a27;
+  color: #2449eb;
 }
 .cost-grid {
   display: grid;
@@ -29,7 +29,7 @@
   scroll-margin-top: 24px;
 }
 .legal-page input:focus-visible {
-  outline: 3px solid #284a27;
+  outline: 3px solid #2449eb;
   outline-offset: 3px;
 }
 @media (max-width: 600px) {

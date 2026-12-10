@@ -120,7 +120,7 @@ export function Auth() {
     <>
       <View
         style={{
-          backgroundColor: "#dcebc9",
+          backgroundColor: "#eef1ff",
           padding: 22,
           borderRadius: 22,
           gap: 12,
