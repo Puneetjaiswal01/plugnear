@@ -36,11 +36,11 @@ for (const size of [192, 512]) {
   const generated = await generateImageAsync(
     { projectRoot: fileURLToPath(root), cacheType: "pwa-icons" },
     {
-      src: fileURLToPath(new URL("../mobile/assets/icon.png", root)),
+      src: fileURLToPath(new URL("../mobile/assets/identity-icon.png", root)),
       width: size,
       height: size,
       resizeMode: "contain",
-      backgroundColor: "#FAFAF5",
+      backgroundColor: "#F5F7EF",
     },
   );
   await writeFile(
@@ -66,8 +66,8 @@ await writeFile(
     start_url: "/app/",
     scope: "/app/",
     display: "standalone",
-    background_color: "#FAFAF5",
-    theme_color: "#2449eb",
+    background_color: "#F5F7EF",
+    theme_color: "#284a27",
     icons: [192, 512].map((size) => ({
       src: `/app/icons/icon-${size}.png`,
       sizes: `${size}x${size}`,
@@ -86,7 +86,7 @@ await writeFile(
   appHtmlUrl,
   html.replace(
     "</head>",
-    '<link rel="manifest" href="/app/manifest.webmanifest"><meta name="theme-color" content="#2449eb"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="/app/icons/icon-192.png"><script src="/app/pwa.js" defer></script></head>',
+    '<link rel="manifest" href="/app/manifest.webmanifest"><meta name="theme-color" content="#284a27"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="/app/icons/icon-192.png"><script src="/app/pwa.js" defer></script></head>',
   ),
 );
 async function publicAssets(dir, prefix = "") {

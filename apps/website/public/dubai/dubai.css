@@ -1,5 +1,5 @@
 body {
-  background: #f6f8f8;
+  background: #f5f7ef;
 }
 .header nav {
   display: flex;
@@ -7,7 +7,7 @@ body {
   font-size: 13px;
 }
 .header nav a[aria-current] {
-  color: #2449eb;
+  color: #284a27;
   font-weight: 700;
 }
 .dubai-page > section {
@@ -29,13 +29,13 @@ body {
 }
 .dubai-page p {
   max-width: 700px;
-  color: #465668;
+  color: #4f634c;
   line-height: 1.8;
   margin: 16px 0;
 }
 .dubai-status {
-  background: #eaf0ff;
-  border: 1px solid #c4d2f5;
+  background: #e8efdf;
+  border: 1px solid #dcebc9;
   border-radius: 12px;
   padding: 14px 18px;
   font-size: 13px;
@@ -49,11 +49,11 @@ body {
 .dubai-concept {
   position: relative;
   overflow: hidden;
-  background: #112035;
+  background: #253d23;
   border-radius: 26px;
   min-height: 430px;
   padding: 30px;
-  color: #f5f8fc;
+  color: #f5f7ef;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -61,7 +61,7 @@ body {
 .dubai-concept > span {
   font: 10px monospace;
   letter-spacing: 1.5px;
-  color: #d4f54a;
+  color: #cce5b3;
 }
 .dubai-concept strong {
   font-size: 50px;
@@ -71,7 +71,7 @@ body {
 }
 .dubai-concept small {
   font-size: 10px;
-  color: #c5d1de;
+  color: #d4dfca;
   z-index: 1;
 }
 .dubai-skyline {
@@ -86,8 +86,8 @@ body {
 }
 .dubai-skyline i {
   display: block;
-  background: linear-gradient(#5675a4, #1c324f);
-  border: 1px solid #88a5c3;
+  background: linear-gradient(#789660, #304a2d);
+  border: 1px solid #b2ca9a;
   width: 35px;
   height: 130px;
 }
@@ -123,7 +123,7 @@ body {
 .dubai-cards article {
   padding: 25px;
   background: #fff;
-  border: 1px solid #dce3e7;
+  border: 1px solid #d5dfcd;
   border-radius: 18px;
 }
 .dubai-cards h3 {
@@ -133,13 +133,13 @@ body {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
   gap: 60px;
-  border-top: 1px solid #dce3e7;
-  border-bottom: 1px solid #dce3e7;
+  border-top: 1px solid #d5dfcd;
+  border-bottom: 1px solid #d5dfcd;
 }
 .dubai-readiness li {
   margin: 0 0 20px;
   line-height: 1.8;
-  color: #465668;
+  color: #4f634c;
 }
 .dubai-fields {
   display: grid;
@@ -149,7 +149,7 @@ body {
 #dubai-enquiry-form {
   padding: 28px;
   background: #fff;
-  border: 1px solid #dce3e7;
+  border: 1px solid #d5dfcd;
   border-radius: 18px;
   max-width: 900px;
 }
@@ -165,7 +165,7 @@ body {
   width: 100%;
   min-width: 0;
   padding: 13px;
-  border: 1px solid #8a9baa;
+  border: 1px solid #9caf8c;
   border-radius: 8px;
   font: inherit;
   background: #fff;
@@ -178,7 +178,7 @@ body {
 }
 #dubai-enquiry-form a,
 .dubai-reference a {
-  color: #2449eb;
+  color: #284a27;
   text-decoration: underline;
 }
 .dubai-footer {
@@ -186,14 +186,14 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  border-top: 1px solid #dce3e7;
+  border-top: 1px solid #d5dfcd;
   font-size: 13px;
 }
 .dubai-page a:focus-visible,
 .dubai-page input:focus-visible,
 .dubai-page select:focus-visible,
 .dubai-page button:focus-visible {
-  outline: 3px solid #2449eb;
+  outline: 3px solid #284a27;
   outline-offset: 4px;
 }
 @media (max-width: 800px) {

@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import {
-  Image,
   ScrollView,
   Text,
   View,
@@ -122,19 +121,33 @@ export default function App() {
             justifyContent: "space-between",
           }}
         >
-          <View style={{ width: 180, height: 42, overflow: "hidden" }}>
-            <Image
-              source={require("./assets/brand/logo.png")}
-              accessibilityLabel="PlugNear"
+          <View
+            accessibilityLabel="PlugNear"
+            style={{ flexDirection: "row", gap: 9, alignItems: "center" }}
+          >
+            <View
               style={{
-                width: 184,
-                height: 77,
-                position: "absolute",
-                top: -17,
-                left: -2,
+                width: 30,
+                height: 35,
+                borderWidth: 1.8,
+                borderColor: palette.ink,
+                borderRadius: 9,
+                alignItems: "center",
+                justifyContent: "center",
               }}
-              resizeMode="contain"
-            />
+            >
+              <Text style={{ color: palette.ink, fontSize: 25 }}>ϟ</Text>
+            </View>
+            <Text
+              style={{
+                color: palette.ink,
+                fontSize: 25,
+                fontWeight: "800",
+                letterSpacing: -1.3,
+              }}
+            >
+              PlugNear
+            </Text>
           </View>
           <Text style={[s.label, { flexShrink: 1, textAlign: "right" }]}>
             {market === "IN"
@@ -146,12 +159,19 @@ export default function App() {
         </View>
         <View
           style={{
-            backgroundColor: "#eef1ff",
+            backgroundColor: "#e0eccf",
             paddingVertical: 9,
             paddingHorizontal: 22,
           }}
         >
-          <Text style={{ fontSize: 10, color: "#2449eb", textAlign: "center" }}>
+          <Text
+            style={{
+              fontSize: 12,
+              lineHeight: 18,
+              color: "#284a27",
+              textAlign: "center",
+            }}
+          >
             {market === "IN"
               ? "Pilot · Direct UPI receipt is confirmed by hosts, not by a bank integration."
               : "Dubai · Partnership enquiries only. Booking and payment are not available."}

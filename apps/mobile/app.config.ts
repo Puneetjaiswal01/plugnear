@@ -27,7 +27,7 @@ export default (): ExpoConfig => {
     slug: "plugnear",
     version: "0.5.0",
     scheme: "plugnear",
-    icon: "./assets/icon.png",
+    icon: "./assets/identity-icon.png",
     ...(projectId ? { extra: { eas: { projectId } } } : {}),
     orientation: "portrait",
     userInterfaceStyle: "light",
@@ -41,8 +41,8 @@ export default (): ExpoConfig => {
       package: "in.plugnear.mobile",
       versionCode: 1,
       adaptiveIcon: {
-        foregroundImage: "./assets/icon.png",
-        backgroundColor: "#FAFAF5",
+        foregroundImage: "./assets/identity-icon.png",
+        backgroundColor: "#F5F7EF",
       },
       blockedPermissions: [
         "android.permission.RECORD_AUDIO",

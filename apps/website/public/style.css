@@ -1,9 +1,9 @@
 :root {
-  --blue: #2449eb;
+  --blue: #284a27;
   --ink: #202726;
-  --lime: #d4f54a;
-  --paper: #fafaf5;
-  --muted: #747a74;
+  --lime: #cce5b3;
+  --paper: #f5f7ef;
+  --muted: #53634e;
   --line: #e0e3d9;
   font-family: "DM Sans", sans-serif;
   font-synthesis: none;
@@ -598,7 +598,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 7px 12px #2449eb16;
+  box-shadow: 0 7px 12px #284a2716;
   transform: rotate(-45deg);
 }
 .map-pin svg {
@@ -636,7 +636,7 @@ p {
   background: var(--blue);
   border: 3px solid #fff;
   border-radius: 50%;
-  box-shadow: 0 0 0 8px #2449eb15;
+  box-shadow: 0 0 0 8px #284a2715;
 }
 .map-bottom {
   position: absolute;
@@ -2009,7 +2009,7 @@ dialog p {
   background: #fff;
 }
 .offerings-grid > a:first-child {
-  background: #eef1ff;
+  background: #e8efdf;
 }
 .offerings-grid > a:nth-child(2) {
   background: #eff6cf;
@@ -2081,7 +2081,7 @@ dialog p {
 }
 .product-preview {
   min-height: 220px;
-  background: #eef1ff;
+  background: #e8efdf;
   border: 1px solid #dce2ff;
   border-radius: 14px;
   padding: 22px;
@@ -2262,7 +2262,7 @@ dialog p {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
-  background: #eef1ff;
+  background: #e8efdf;
   border-radius: 16px;
   padding: 28px;
   margin-top: 25px;
@@ -2450,4 +2450,13 @@ dialog p {
     padding-top: 3.5rem;
     padding-bottom: 3.5rem;
   }
+}
+
+/* Vector wordmark sizing, shared by public headers and footers. */
+.logo img {
+  position: static;
+  width: 182px;
+  height: 44px;
+  object-fit: contain;
+  object-position: left center;
 }

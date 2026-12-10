@@ -234,7 +234,7 @@ function App() {
       <main className="auth">
         <div className="auth-story">
           <div className="brand">
-            <img src="/brand/logo.png" alt="PlugNear" />
+            <img src="/brand/wordmark.svg" alt="PlugNear" />
           </div>
           <span className="eyebrow">THE NEIGHBOURHOOD CHARGING NETWORK</span>
           <h1>
@@ -249,7 +249,7 @@ function App() {
         </div>
         <div className="auth-form">
           <div className="brand mobile-brand">
-            <img src="/brand/logo.png" alt="PlugNear" />
+            <img src="/brand/wordmark.svg" alt="PlugNear" />
           </div>
           <span className="eyebrow">PLUGNEAR OPERATIONS</span>
           <h2>
@@ -314,7 +314,7 @@ function App() {
     <div className="shell">
       <aside>
         <div className="brand">
-          <img src="/brand/logo.png" alt="PlugNear" />
+          <img src="/brand/wordmark.svg" alt="PlugNear" />
         </div>
         <span className="sidebar-label">WORKSPACE</span>
         <nav>

@@ -118,12 +118,23 @@ export function Auth() {
       : 0;
   return (
     <>
-      <Text style={s.text}>EVERY EV. EVERY JOURNEY.</Text>
-      <Text style={s.title}>{"Find. Request.\nPay your host. Charge."}</Text>
-      <Text style={s.text}>
-        Cars, taxis, bikes, scooters and fleets. Find a nearby charger or share
-        yours — one connected charging community for India.
-      </Text>
+      <View
+        style={{
+          backgroundColor: "#dcebc9",
+          padding: 22,
+          borderRadius: 22,
+          gap: 12,
+        }}
+      >
+        <Text style={s.label}>EVERY EV. EVERY JOURNEY.</Text>
+        <Text style={s.title}>
+          {"Your next charge.\nCloser than you think."}
+        </Text>
+        <Text style={s.text}>
+          Cars, taxis, bikes, scooters and fleets. Find a nearby charger or
+          share yours — one connected charging community for India.
+        </Text>
+      </View>
       <View style={{ flexDirection: "row", gap: 12 }}>
         <View style={{ flex: 1 }}>
           <Card>

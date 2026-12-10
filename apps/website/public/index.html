@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#2449eb" />
+    <meta name="theme-color" content="#284a27" />
     <title>Delhi NCR EV Charging Pilot for Drivers & Hosts | PlugNear</title>
     <meta
       name="description"
@@ -52,7 +52,7 @@
             "@id": "https://www.plugnear.in/#organization",
             "name": "PlugNear",
             "url": "https://www.plugnear.in/",
-            "logo": "https://www.plugnear.in/assets/brand/logo.png",
+            "logo": "https://www.plugnear.in/assets/brand/wordmark.svg",
             "email": "puneetjaiswal@zohomail.in",
             "contactPoint": [
               {
@@ -126,10 +126,10 @@
     <header class="header">
       <a href="/" aria-label="PlugNear home" class="logo"
         ><img
-          src="/assets/brand/logo.png"
+          src="/assets/brand/wordmark.svg"
           alt="PlugNear"
-          width="200"
-          height="83"
+          width="220"
+          height="48"
       /></a>
       <nav aria-label="Main navigation" id="navigation">
         <a href="#discover">Discover</a><a href="#how-it-works">How it works</a
@@ -161,16 +161,16 @@
             >
           </h1>
           <p class="hero-description">
-            Find a charging stop that fits your vehicle. Share a suitable
-            charger at home or at your business. Plan the charging needs of your
-            fleet. One place for India’s everyday EV journeys.
+            EV charging, powered by neighbourhood hosts. Discover compatible
+            chargers, request a time window and connect with your host. Built
+            for cars, taxis, bikes and fleets.
           </p>
           <div class="hero-actions">
             <a class="button primary" href="/app/?mode=find"
               ><svg><use href="#pin" /></svg> Find a charger
-              <svg><use href="#arrow" /></svg></a
+              <svg><use href="#plug" /></svg></a
             ><a class="button secondary" href="/app/?mode=host"
-              >List your charger <svg><use href="#diagonal" /></svg
+              >List your charger <svg><use href="#plug" /></svg
             ></a>
           </div>
           <a class="business-entry text-link" href="#for-fleets"
@@ -182,130 +182,50 @@
             ><span>Made for India. Powered by people.</span>
           </div>
         </div>
-        <div
-          class="hero-visual energy-scene"
-          role="img"
-          aria-label="Concept illustration of a charging point connecting homes, drivers and fleets; not a map of live chargers"
+        <figure
+          class="hero-visual phone-scene"
+          aria-labelledby="concept-caption"
         >
-          <div class="scene-top">
-            <span><i></i> THE NEIGHBOURHOOD NETWORK</span
-            ><span>01 / CONCEPT</span>
+          <div class="map-backdrop" aria-hidden="true">
+            <i></i><i></i><i></i><span class="floating-pin pin-a">ϟ</span
+            ><span class="floating-pin pin-b">ϟ</span
+            ><span class="floating-pin pin-c">ϟ</span>
           </div>
-          <div class="energy-orbit orbit-one"></div>
-          <div class="energy-orbit orbit-two"></div>
-          <svg class="energy-art" viewBox="0 0 600 530" aria-hidden="true">
-            <defs>
-              <linearGradient id="charger-body" x1="0" y1="0" x2="1" y2="1">
-                <stop stop-color="#465672" />
-                <stop offset=".45" stop-color="#172238" />
-                <stop offset="1" stop-color="#080e1a" />
-              </linearGradient>
-              <linearGradient id="charger-edge" x1="0" y1="0" x2="1" y2="1">
-                <stop stop-color="#baff85" />
-                <stop offset=".5" stop-color="#526eff" />
-                <stop offset="1" stop-color="#121d35" />
-              </linearGradient>
-              <linearGradient id="ground-glow">
-                <stop stop-color="#2449eb" stop-opacity="0" />
-                <stop offset=".5" stop-color="#a5ff89" stop-opacity=".5" />
-                <stop offset="1" stop-color="#2449eb" stop-opacity="0" />
-              </linearGradient>
-            </defs>
-            <g stroke="#66819b" stroke-opacity=".22" fill="none">
-              <path d="M50 365 300 215 550 365 300 510Z" />
-              <path
-                d="M90 390 340 240M150 425 400 275M210 460 460 310M90 340 340 490M150 305 400 455M210 270 460 420"
-              />
-            </g>
-            <ellipse
-              cx="300"
-              cy="408"
-              rx="160"
-              ry="49"
-              fill="url(#ground-glow)"
-              stroke="none"
-            />
-            <path
-              d="M120 275 120 350 300 450 470 345 470 240"
-              stroke="#a7e77b"
-              stroke-width="1.2"
-              stroke-dasharray="5 8"
-              opacity=".65"
-            />
-            <path
-              d="m220 375 80-45 83 46-82 48Z"
-              fill="#19243b"
-              stroke="#657c9c"
-            />
-            <path
-              d="m220 375 81 49v15l-81-48Zm81 49 82-48v15l-82 48Z"
-              fill="#111b2d"
-              stroke="#41516a"
-            />
-            <path
-              d="m258 162 63-35 50 28v217l-63 37-50-29Z"
-              fill="url(#charger-body)"
-              stroke="url(#charger-edge)"
-              stroke-width="2"
-            />
-            <path
-              d="m321 127 50 28-63 36-50-29Z"
-              fill="#57697d"
-              stroke="#7b8ca0"
-            />
-            <path d="M308 191v218" stroke="#7d90ad" opacity=".5" />
-            <path
-              d="m271 182 25 14v68l-25-14Z"
-              fill="#09111e"
-              stroke="#788eac"
-            />
-            <path
-              d="m281 202-6 15 7 4-4 16 13-19-8-4 5-9"
-              fill="#d4f54a"
-              stroke="none"
-            />
-            <path
-              d="m321 217 32-18v76l-32 18Z"
-              fill="#101c2c"
-              stroke="#708aa3"
-            />
-            <path
-              d="m329 229 16-9m-16 19 16-9m-16 19 12-7"
-              stroke="#bdff9c"
-              stroke-width="2"
-            />
-            <path
-              d="M360 292c45-27 72 12 63 54-7 35-41 56-43 13l1-44"
-              stroke="#090f1b"
-              stroke-width="12"
-            />
-            <path
-              d="M360 292c45-27 72 12 63 54-7 35-41 56-43 13l1-44"
-              stroke="#7489a3"
-              stroke-width="2"
-            />
-            <path
-              d="m375 305 11-6 4 17-11 6Z"
-              fill="#d4f54a"
-              stroke="#d4f54a"
-            />
-            <circle cx="120" cy="275" r="5" fill="#d4f54a" stroke="none" />
-            <circle cx="470" cy="240" r="5" fill="#d4f54a" stroke="none" />
-          </svg>
-          <div class="network-node node-home">
-            <svg><use href="#plug" /></svg><span>YOUR CHARGER</span>
+          <div class="phone-device" aria-hidden="true">
+            <div class="phone-status"><span>9:41</span><span>▮▮▮ ▰</span></div>
+            <div class="phone-notch"></div>
+            <div class="phone-brand">ϟ plugnear</div>
+            <div class="phone-heading">
+              Your next charge.<br /><strong>Closer than you think.</strong>
+            </div>
+            <div class="phone-search">
+              <span>⌕</span> Find a charger nearby <span>☷</span>
+            </div>
+            <div class="phone-map">
+              <span class="phone-map-city">DELHI NCR · CONCEPT</span>
+              <div class="phone-park"></div>
+              <span class="phone-map-pin one">ϟ</span
+              ><span class="phone-map-pin two">ϟ</span
+              ><span class="phone-location"></span><small>You are here</small>
+            </div>
+            <div class="phone-listing">
+              <span class="phone-plug">ϟ</span>
+              <div>
+                <strong>Neighbourhood charging</strong>
+                <p>Find your compatible connection</p>
+                <span>AC charging</span> <span>Host confirmed</span>
+              </div>
+            </div>
+            <div class="phone-nav">
+              <span>⌖<small>Explore</small></span
+              ><span>▤<small>Sessions</small></span
+              ><span>◎<small>Profile</small></span>
+            </div>
           </div>
-          <div class="network-node node-driver">
-            <svg><use href="#car" /></svg><span>YOUR JOURNEY</span>
-          </div>
-          <div class="scene-bottom">
-            <strong>A little power.<br />A closer connection.</strong
-            ><span>HOMES · RIDERS · TAXIS · FLEETS</span>
-          </div>
-          <div class="scene-caption">
-            Original concept illustration · not live inventory
-          </div>
-        </div>
+          <figcaption id="concept-caption">
+            Interface concept · not live charger inventory
+          </figcaption>
+        </figure>
       </section>
       <div class="vehicle-strip section-wrap" aria-label="Vehicle groups">
         <span>BUILT AROUND YOUR EVERYDAY</span>
@@ -1021,10 +941,10 @@
       <div class="footer-top">
         <a class="logo" href="/" aria-label="PlugNear home"
           ><img
-            src="/assets/brand/logo.png"
+            src="/assets/brand/wordmark.svg"
             alt="PlugNear"
-            width="200"
-            height="83"
+            width="220"
+            height="48"
             loading="lazy"
         /></a>
         <p>Good neighbours. Great connections.</p>

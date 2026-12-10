@@ -1,26 +1,26 @@
 /* PlugNear's original visual system. Scoped to the public homepage. */
 .future-home {
-  --paper: #f6f8f8;
-  --ink: #111c28;
-  --line: #dce3e6;
+  --paper: #f5f7ef;
+  --ink: #253d23;
+  --line: #d5dfcd;
   background: var(--paper);
 }
 .future-home .announcement {
-  background: #102035;
+  background: #253d23;
   min-height: 36px;
 }
 .future-home .header {
   height: 82px;
   margin-top: 20px;
   padding: 0 25px;
-  border: 1px solid #dce3e7;
+  border: 1px solid #d5dfcd;
   border-radius: 48px;
   background: #ffffffed;
   position: relative;
   z-index: 10;
 }
 .future-home .nav-cta {
-  background: #122035;
+  background: #253d23;
   border-radius: 30px;
   padding: 13px 18px;
   color: #fff;
@@ -38,14 +38,14 @@
   font-weight: 650;
 }
 .future-home .hero .eyebrow {
-  color: #3f5269;
+  color: #4f634c;
   font-size: 9px;
   letter-spacing: 1.4px;
   margin-bottom: 25px;
 }
 .future-home .hero .underline {
   background: none;
-  color: #2449eb;
+  color: #284a27;
 }
 .future-home .hero .underline::after {
   display: none;
@@ -64,123 +64,6 @@
 .future-home .hero-note {
   margin-top: 22px;
 }
-.future-home .energy-scene {
-  min-height: 520px;
-  aspect-ratio: 1.02;
-  border-radius: 28px;
-  overflow: hidden;
-  background:
-    radial-gradient(ellipse at 75% 25%, #28505a70, transparent 55%),
-    radial-gradient(ellipse at 15% 80%, #283c9b80, transparent 60%), #0a1423;
-  color: #e9f0f7;
-  box-shadow: 0 22px 65px #12203518;
-  isolation: isolate;
-}
-.scene-top {
-  position: absolute;
-  inset: 28px 25px auto;
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  font: 8px/1.6 monospace;
-  letter-spacing: 1.1px;
-  color: #c0d0df;
-  z-index: 2;
-}
-.scene-top i {
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  background: #d4f54a;
-  border-radius: 50%;
-  margin-right: 7px;
-}
-.energy-art {
-  position: absolute;
-  top: 28px;
-  left: 0;
-  width: 100%;
-  height: calc(100% - 90px);
-  stroke-width: 1;
-  overflow: visible;
-}
-.energy-orbit {
-  position: absolute;
-  width: 360px;
-  height: 360px;
-  border: 1px solid #92bcdb1c;
-  border-radius: 50%;
-  top: 60px;
-  left: calc(50% - 180px);
-}
-.orbit-two {
-  width: 470px;
-  height: 470px;
-  left: calc(50% - 235px);
-  top: 5px;
-  border-style: dashed;
-  opacity: 0.6;
-}
-.network-node {
-  position: absolute;
-  padding: 13px 15px;
-  background: #182d40eb;
-  border: 1px solid #6c8f9d6b;
-  border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  box-shadow: 0 10px 30px #0003;
-}
-.network-node svg {
-  color: #d4f54a;
-  width: 24px;
-  height: 24px;
-}
-.network-node span {
-  font: 8px/1.4 monospace;
-  letter-spacing: 1px;
-}
-.node-home {
-  top: 38%;
-  left: 7%;
-  transform: rotate(-6deg);
-}
-.node-driver {
-  top: 26%;
-  right: 6%;
-  transform: rotate(6deg);
-}
-.scene-bottom {
-  position: absolute;
-  bottom: 44px;
-  left: 25px;
-  right: 25px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 20px;
-}
-.scene-bottom strong {
-  font-family: Manrope, sans-serif;
-  font-weight: 500;
-  font-size: 22px;
-  line-height: 1.2;
-  letter-spacing: -0.8px;
-}
-.scene-bottom > span {
-  max-width: 120px;
-  font: 8px/1.8 monospace;
-  color: #bbcfdf;
-  letter-spacing: 1px;
-}
-.scene-caption {
-  position: absolute;
-  bottom: 16px;
-  left: 25px;
-  font-size: 8px;
-  color: #b2c3d4;
-}
 .vehicle-strip {
   display: flex;
   align-items: center;
@@ -191,7 +74,7 @@
 }
 .vehicle-strip > span {
   font: 9px/1.7 monospace;
-  color: #4e6274;
+  color: #4f634c;
   letter-spacing: 1px;
 }
 .vehicle-strip > div {
@@ -204,26 +87,26 @@
   display: none;
 }
 .future-home .offerings {
-  background: #101e30;
+  background: #253d23;
   color: #f5f7fa;
   border-radius: 28px;
   padding: 65px 45px;
   margin-top: 12px;
 }
 .future-home .offerings > .eyebrow {
-  color: #d4f54a;
+  color: #cce5b3;
 }
 .future-home .offerings-intro,
 .future-home .offerings-note {
-  color: #bfcbd8;
+  color: #d4dfca;
 }
 .future-home .offerings-grid {
   gap: 16px;
 }
 .future-home .offerings-grid > a {
-  background: #1b2b40;
+  background: #304a2d;
   color: #f5f7fa;
-  border: 1px solid #36465b;
+  border: 1px solid #53684a;
   border-radius: 18px;
   transition:
     transform 0.2s,
@@ -231,15 +114,15 @@
 }
 .future-home .offerings-grid > a:hover {
   transform: translateY(-4px);
-  border-color: #d4f54a;
+  border-color: #cce5b3;
 }
 .future-home .offerings-grid > a span,
 .future-home .offerings-grid > a strong {
-  color: #dcf788;
+  color: #cce5b3;
 }
 .future-home .offerings-grid > a p,
 .future-home .offerings-grid > a small {
-  color: #c3cdda;
+  color: #d4dfca;
 }
 .future-home .how {
   padding-top: 100px;
@@ -249,7 +132,7 @@
 }
 .future-home .charging-steps article {
   background: #fff;
-  border: 1px solid #dce3e7;
+  border: 1px solid #d5dfcd;
   border-radius: 18px;
   padding: 24px 20px;
 }
@@ -262,24 +145,24 @@
   letter-spacing: -0.7px;
 }
 .future-home .host-band {
-  background: #d4f54a;
+  background: #cce5b3;
 }
 .future-home .host-poster {
   border-radius: 20px;
-  box-shadow: 14px 16px 0 #aac937;
+  box-shadow: 14px 16px 0 #a6c78c;
 }
 .future-home .hosting-guide-cards article {
   background: #fff;
-  border-color: #dce3e7;
+  border-color: #d5dfcd;
   border-radius: 18px;
 }
 .future-home .fleet-priorities {
-  background: #e9edf8;
+  background: #e8efdf;
   border-radius: 22px;
 }
 .future-home .trust {
-  border-top: 1px solid #dce3e7;
-  border-bottom: 1px solid #dce3e7;
+  border-top: 1px solid #d5dfcd;
+  border-bottom: 1px solid #d5dfcd;
 }
 .future-home .stage-note {
   color: #49594e;
@@ -290,13 +173,10 @@
 }
 .future-home a:focus-visible,
 .future-home button:focus-visible {
-  outline: 3px solid #2449eb;
+  outline: 3px solid #284a27;
   outline-offset: 5px;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .energy-scene .orbit-one {
-    animation: energy-arrive 1.5s ease-out both;
-  }
   @keyframes energy-arrive {
     from {
       opacity: 0;
@@ -311,9 +191,6 @@
 @media (max-width: 1100px) {
   .future-home .hero {
     gap: 30px;
-  }
-  .future-home .energy-scene {
-    min-height: 460px;
   }
 
   .vehicle-strip > div {
@@ -340,10 +217,6 @@
   }
   .future-home .hero-description {
     font-size: 14px;
-  }
-  .future-home .energy-scene {
-    min-height: 420px;
-    aspect-ratio: 1.08;
   }
   .future-home .hero .eyebrow {
     font-size: 8px;
@@ -378,44 +251,12 @@
   .future-home .hero h1 {
     font-size: 48px;
   }
-  .future-home .energy-scene {
-    min-height: 385px;
-  }
-  .scene-top {
-    inset: 22px 18px auto;
-    font-size: 7px;
-    letter-spacing: 0.5px;
-  }
-  .scene-top span:last-child {
-    display: none;
-  }
-  .network-node {
-    padding: 10px;
-  }
-  .network-node span {
-    font-size: 6px;
-  }
-  .scene-bottom {
-    left: 18px;
-    right: 18px;
-  }
-  .scene-bottom strong {
-    font-size: 19px;
-  }
-  .scene-bottom > span {
-    max-width: 85px;
-    font-size: 7px;
-  }
-  .scene-caption {
-    left: 18px;
-    font-size: 7px;
-  }
   .vehicle-strip > div {
     font-size: 14px;
   }
 
   .future-home .host-poster {
-    box-shadow: 8px 10px 0 #aac937;
+    box-shadow: 8px 10px 0 #a6c78c;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -434,23 +275,12 @@
 .future-home .hero {
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
 }
-.future-home .energy-scene {
-  width: 100%;
-  min-width: 0;
-}
 @media (max-width: 900px) {
   .future-home .hero {
     grid-template-columns: minmax(0, 1fr);
   }
-  .future-home .energy-scene {
-    height: 500px;
-    aspect-ratio: auto;
-  }
 }
 @media (max-width: 480px) {
-  .future-home .energy-scene {
-    height: 400px;
-  }
   .future-home .nav-cta {
     padding: 10px 12px;
     white-space: nowrap;
@@ -498,7 +328,7 @@
 .vehicle-types svg {
   width: 25px;
   height: 25px;
-  color: #2449eb;
+  color: #284a27;
   stroke-width: 1.5;
 }
 @media (max-width: 1100px) {
@@ -518,5 +348,453 @@
   .vehicle-types svg {
     width: 22px;
     height: 22px;
+  }
+}
+
+/* Neighbourhood green: shared with the app and dashboard. */
+.future-home .hero {
+  position: relative;
+  background: #cbe4b0;
+  border: 1px solid #bdd59f;
+  border-radius: 30px;
+  margin-top: 24px;
+  padding: 54px 46px;
+  gap: 32px;
+  overflow: hidden;
+  isolation: isolate;
+}
+.future-home .hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(#5273420a 1px, transparent 1px),
+    linear-gradient(90deg, #5273420a 1px, transparent 1px);
+  background-size: 38px 38px;
+  pointer-events: none;
+  z-index: -1;
+}
+.future-home .hero h1 {
+  font-size: clamp(42px, 4.6vw, 65px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  color: #253d23;
+}
+.future-home .hero .underline {
+  color: #253d23;
+}
+.future-home .hero .eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  color: #405b34;
+}
+.future-home .hero-description {
+  font-size: 17px;
+  line-height: 1.75;
+  color: #465f3c;
+}
+.future-home .hero .button {
+  border-radius: 9px;
+  padding: 15px 19px;
+  min-height: 54px;
+  gap: 10px;
+}
+.future-home .hero .secondary {
+  background: #e8f2db;
+  border: 1px solid #7a9569;
+  color: #253d23;
+}
+.future-home .hero-note {
+  font-size: 13px;
+  color: #465f3c;
+}
+.future-home .hero .business-entry {
+  font-size: 14px;
+}
+.phone-scene {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  height: 570px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.map-backdrop {
+  position: absolute;
+  inset: -90px -120px -55px -60px;
+  overflow: hidden;
+  transform: rotate(-22deg);
+  pointer-events: none;
+}
+.map-backdrop i {
+  position: absolute;
+  height: 7px;
+  width: 140%;
+  left: -20%;
+  background: #a9cc8c88;
+  top: 25%;
+}
+.map-backdrop i:nth-child(2) {
+  top: 60%;
+  transform: rotate(62deg);
+}
+.map-backdrop i:nth-child(3) {
+  top: 80%;
+  transform: rotate(-10deg);
+}
+.floating-pin {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 48px;
+  border-radius: 50% 50% 50% 6px;
+  background: #f4f9eb;
+  border: 1px solid #8eac7b;
+  color: #527342;
+  font-size: 25px;
+  transform: rotate(22deg);
+  box-shadow: 0 5px 20px #284a2712;
+}
+.pin-a {
+  top: 32%;
+  left: 10%;
+}
+.pin-b {
+  top: 12%;
+  right: 15%;
+}
+.pin-c {
+  bottom: 12%;
+  right: 4%;
+}
+.phone-device {
+  position: relative;
+  flex-shrink: 0;
+  width: 272px;
+  height: 516px;
+  border: 7px solid #253d23;
+  border-radius: 44px;
+  background: #fbfcf6;
+  box-shadow: 8px 20px 38px #253d2322;
+  transform: rotate(9deg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #253d23;
+}
+.phone-status {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 10px 17px 12px;
+}
+.phone-notch {
+  position: absolute;
+  top: 0;
+  left: 78px;
+  width: 105px;
+  height: 17px;
+  border-radius: 0 0 12px 12px;
+  background: #253d23;
+}
+.phone-brand {
+  font-size: 20px;
+  font-weight: 750;
+  font-style: italic;
+  letter-spacing: -1px;
+  padding: 7px 17px 0;
+}
+.phone-heading {
+  font-size: 17px;
+  line-height: 1.45;
+  padding: 16px 17px 12px;
+  letter-spacing: -0.7px;
+}
+.phone-heading strong {
+  font-weight: 650;
+}
+.phone-search {
+  margin: 0 13px 10px;
+  padding: 12px 9px;
+  border: 1px solid #dfe6d6;
+  border-radius: 9px;
+  background: #fff;
+  font-size: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 7px;
+  box-shadow: 0 4px 9px #253d2305;
+}
+.phone-search span {
+  font-size: 16px;
+}
+.phone-map {
+  position: relative;
+  flex: 1;
+  min-height: 130px;
+  background: #eef0e6;
+  background-image:
+    linear-gradient(
+      34deg,
+      transparent 45%,
+      white 46%,
+      white 49%,
+      transparent 50%
+    ),
+    linear-gradient(
+      116deg,
+      transparent 43%,
+      white 44%,
+      white 47%,
+      transparent 48%
+    );
+  background-size: 100px 85px;
+}
+.phone-map-city {
+  position: absolute;
+  top: 8px;
+  left: 13px;
+  font: 8px monospace;
+  letter-spacing: 1.4px;
+  color: #5b7051;
+}
+.phone-park {
+  position: absolute;
+  top: 42px;
+  left: 80px;
+  width: 105px;
+  height: 55px;
+  background: #cce0b9;
+  border-radius: 18px;
+  transform: rotate(-19deg);
+}
+.phone-map-pin {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  background: #42643a;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 20px;
+  box-shadow: 0 2px 6px #253d2320;
+}
+.phone-map-pin.one {
+  left: 59px;
+  top: 36px;
+}
+.phone-map-pin.two {
+  right: 29px;
+  bottom: 13px;
+}
+.phone-location {
+  position: absolute;
+  left: 125px;
+  bottom: 35px;
+  width: 14px;
+  height: 14px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #6f97c7;
+  box-shadow: 0 0 0 7px #6f97c733;
+}
+.phone-map small {
+  position: absolute;
+  left: 112px;
+  bottom: 16px;
+  font-size: 7px;
+  color: #526d7c;
+}
+.phone-listing {
+  display: flex;
+  gap: 9px;
+  padding: 13px 10px;
+  margin: 10px 12px 3px;
+  border: 1px solid #e0e6d8;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 5px 9px #253d2306;
+}
+.phone-plug {
+  align-self: flex-start;
+  background: #e8efdf;
+  border-radius: 5px;
+  padding: 0 6px;
+  font-size: 24px;
+}
+.phone-listing strong {
+  font-size: 10px;
+}
+.phone-listing p {
+  font-size: 8px;
+  color: #58704d;
+  margin: 6px 0 9px;
+}
+.phone-listing div > span {
+  font-size: 7px;
+  background: #eef3e7;
+  padding: 3px;
+  border-radius: 3px;
+}
+.phone-nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 6px 10px;
+}
+.phone-nav > span {
+  font-size: 21px;
+  text-align: center;
+}
+.phone-nav small {
+  display: block;
+  font-size: 8px;
+  margin-top: 3px;
+}
+.phone-scene figcaption {
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font: 11px/1.6 monospace;
+  color: #465f3c;
+  letter-spacing: 0.3px;
+}
+.logo img {
+  object-fit: contain;
+  object-position: left center;
+}
+.future-home .header .logo img {
+  width: 173px;
+  height: 42px;
+}
+.future-home .footer-top .logo img {
+  width: 190px;
+  height: 48px;
+}
+.future-home .offerings {
+  background: #253d23;
+}
+.future-home .host-band {
+  background: #dcebc9;
+}
+.future-home .closing {
+  background: #253d23;
+}
+.future-home .header {
+  border-radius: 15px;
+}
+.future-home .nav-cta {
+  border-radius: 9px;
+}
+.future-home .hero .note-icon {
+  background: #e5f1d6;
+}
+@media (max-width: 1100px) {
+  .future-home .hero {
+    padding: 40px 30px;
+    gap: 22px;
+  }
+  .phone-device {
+    transform: rotate(6deg);
+  }
+  .phone-scene {
+    height: 550px;
+  }
+  .future-home .hero h1 {
+    font-size: clamp(40px, 5vw, 56px);
+  }
+}
+@media (max-width: 900px) {
+  .future-home .hero {
+    padding: 35px 26px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .future-home .hero h1 {
+    font-size: clamp(40px, 7vw, 62px);
+  }
+  .phone-scene {
+    height: 530px;
+  }
+  .phone-device {
+    transform: rotate(3deg);
+  }
+  .future-home .hero-description {
+    max-width: 580px;
+  }
+  .map-backdrop {
+    inset: -20px -30px;
+  }
+}
+@media (max-width: 480px) {
+  .future-home .hero {
+    margin-top: 16px;
+    padding: 30px 20px;
+    border-radius: 20px;
+    gap: 24px;
+  }
+  .future-home .hero h1 {
+    font-size: clamp(35px, 10vw, 46px);
+  }
+  .future-home .hero-description {
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  .future-home .hero .eyebrow {
+    font-size: 10px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+  }
+  .future-home .hero-actions {
+    align-items: stretch;
+    gap: 10px;
+  }
+  .future-home .hero .button {
+    width: 100%;
+    justify-content: center;
+  }
+  .phone-scene {
+    height: 475px;
+  }
+  .phone-device {
+    transform: none;
+    width: 248px;
+    height: 456px;
+    border-radius: 37px;
+  }
+  .phone-notch {
+    left: 65px;
+  }
+  .phone-heading {
+    font-size: 16px;
+    padding-top: 12px;
+  }
+  .phone-listing {
+    margin-top: 6px;
+    padding: 10px 8px;
+  }
+  .phone-nav {
+    padding-top: 8px;
+  }
+  .phone-scene figcaption {
+    bottom: -14px;
+    font-size: 10px;
+  }
+  .phone-map {
+    min-height: 100px;
+  }
+  .future-home .header .logo img {
+    width: 140px;
+    height: 38px;
+  }
+  .future-home .hero .business-entry {
+    margin-top: 18px;
   }
 }
