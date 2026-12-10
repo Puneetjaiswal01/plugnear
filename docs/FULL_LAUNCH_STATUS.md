@@ -70,3 +70,7 @@ Code pushed as `ced58c3`: Dubai partnership page, local consented enquiry draft,
 ## Discovery deployment · 2 November 2026
 
 Published connector entry, app sorting/available-only controls, clearer charger details and charging guide. 56 unit/database, 82 local browser and 10 production-site browser checks passed; the production app checks use backend fixtures and do not replace supervised real sessions. Web and Android/iOS bundle exports passed. Production `dpl_EfUmyCX8UNbA3527ZTPRcEyzfAgS` is READY. Prior Dubai publication blocker is resolved for partnership pages/planning only. See [DISCOVERY_UPDATE.md](DISCOVERY_UPDATE.md) for exact scope, CI runner fix and evidence. Existing India operational launch and UAE regulatory/payment/server-isolation gates remain.
+
+## Interface refresh · 10 December 2026
+
+Refreshed the website, web app, Expo UI and operations dashboard while retaining the original PlugNear logo, icon and blue/neon branding after the owner’s correction. Both dedicated production deployments are READY; 54 final local checks and 54 production-site browser checks passed, and CI is green. Original logo byte integrity was verified against the public deployments. Details: [INTERFACE_REFRESH.md](INTERFACE_REFRESH.md). Native exports are not signed releases, and physical charging/payment acceptance remains separate. No Claim360 resources, database policies, payment provider or admin role were changed.
