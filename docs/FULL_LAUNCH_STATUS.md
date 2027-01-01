@@ -74,3 +74,7 @@ Published connector entry, app sorting/available-only controls, clearer charger 
 ## Interface refresh · 10 December 2026
 
 Refreshed the website, web app, Expo UI and operations dashboard while retaining the original PlugNear logo, icon and blue/neon branding after the owner’s correction. Both dedicated production deployments are READY; 54 final local checks and 54 production-site browser checks passed, and CI is green. Original logo byte integrity was verified against the public deployments. Details: [INTERFACE_REFRESH.md](INTERFACE_REFRESH.md). Native exports are not signed releases, and physical charging/payment acceptance remains separate. No Claim360 resources, database policies, payment provider or admin role were changed.
+
+## India-wide website update
+
+Country-wide registration/discovery positioning replaces Delhi-only recruitment wording. The app starts with an India overview and retains location/map-area searches, approved-host requirements and manual UPI confirmation. Original brand assets and colours are preserved. Production `dpl_CDpzvsbyxinrswH1NyF5ZwEEUG3L` is READY; 56 unit/database, 84 local browser and 12 targeted public-site checks passed, and implementation CI is green. See [INDIA_LAUNCH_AND_SEARCH.md](INDIA_LAUNCH_AND_SEARCH.md) for search evidence, Search Console access still needed, and the distinction between web readiness and real operational charging acceptance.

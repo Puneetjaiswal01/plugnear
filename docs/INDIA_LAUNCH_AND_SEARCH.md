@@ -21,3 +21,9 @@ Google's official guidance: https://developers.google.com/search/docs/crawling-i
 Before advertising charging availability, confirm real approved hosts/listings, access/compatibility and at least one successful real-device request, host acceptance, direct UPI receipt confirmation and charging/support session. Browser tests use fixtures; they do not prove real inventory, SMS delivery, bank verification or physical charging. Existing payment, legal, native-store and operational limits still apply. This release changes geographic positioning and discovery presentation, not those integrations.
 
 Build, test and deployment results follow after verification.
+
+## Verified release result
+
+Implementation commit `2507a01e26629e36d8ada0778849ef4283687d93` is pushed to main. TypeScript checks, static/web build, 56 unit/database tests and all 84 desktop/mobile browser tests passed. Production deployment `dpl_CDpzvsbyxinrswH1NyF5ZwEEUG3L` is READY on www.plugnear.in, app.plugnear.in and plugnear.in. All 12 targeted production browser checks passed, covering nationwide messaging/brand schema/About, canonical sitemap routes, local enquiry preparation and fixture-backed GPS/map-area discovery at desktop/mobile sizes. These are not real payment or physical charging tests.
+
+[GitHub validation run 53141225764](https://github.com/Puneetjaiswal01/plugnear/actions/runs/53141225764) completed successfully for the implementation commit. The temporary Cloud-specific browser configs were removed. No Search Console submission, index inclusion or ranking result is claimed; Google connection remains pending.
