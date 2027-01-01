@@ -8,7 +8,7 @@ test('password recovery requests an app callback without revealing account exist
  await expect(page.getByText('If an account exists for this email',{exact:false})).toBeVisible();expect(email).toBe('recover@example.test');expect(redirect).toBe('http://localhost:4174/app/');
 });
 test('public policy and support pages are available without signing in',async({page})=>{
- for(const [path,title] of [['privacy','Privacy policy'],['support','How can we help?'],['terms','Website and early-access terms'],['delete-account','Request account deletion']]){
+ for(const [path,title] of [['privacy','Privacy policy'],['support','How can we help?'],['terms','Website and charging terms'],['delete-account','Request account deletion']]){
   expect((await page.goto(`http://localhost:4175/${path}/`))!.status()).toBe(200);await expect(page.getByRole('heading',{level:1,name:title,exact:true})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  }
 });

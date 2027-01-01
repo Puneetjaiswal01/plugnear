@@ -164,7 +164,7 @@ export function Host({ uid }: { uid: string }) {
         <Text style={s.h2}>02 · List a charger</Text>
         <Text style={s.text}>
           Verification must be approved before you can register or edit a
-          charger. This pilot accepts only the connector types shown below.
+          charger. PlugNear accepts only the connector types shown below.
           Socket-based micro-host listings and 2W/3W compatibility checks are
           not enabled yet. A general wall socket is not an approved charging
           point.
@@ -270,13 +270,11 @@ export function Host({ uid }: { uid: string }) {
               void run(async () => {
                 const from = new Date(),
                   until = new Date(Date.now() + 24 * 3600000);
-                const { error } = await db!
-                  .from("availability")
-                  .insert({
-                    charger_id: c.id,
-                    starts_at: from.toISOString(),
-                    ends_at: until.toISOString(),
-                  });
+                const { error } = await db!.from("availability").insert({
+                  charger_id: c.id,
+                  starts_at: from.toISOString(),
+                  ends_at: until.toISOString(),
+                });
                 if (error) throw error;
                 const result = await db!.rpc("set_charger_online", {
                   p_charger: c.id,

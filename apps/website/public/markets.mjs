@@ -3,7 +3,7 @@ export const MARKETS = Object.freeze({
   IN: Object.freeze({
     code: "IN",
     name: "India",
-    area: "Delhi NCR",
+    area: "India",
     currency: "INR",
     locale: "en-IN",
     timeZone: "Asia/Kolkata",

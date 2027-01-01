@@ -160,7 +160,7 @@ export default function App() {
             }}
           >
             {market === "IN"
-              ? "Pilot · Direct UPI receipt is confirmed by hosts, not by a bank integration."
+              ? "Direct UPI receipt is confirmed by hosts, not by a bank integration."
               : "Dubai · Partnership enquiries only. Booking and payment are not available."}
           </Text>
         </View>

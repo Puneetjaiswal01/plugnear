@@ -11,9 +11,9 @@ import {
   pilotBrief,
   planFleet,
 } from "../apps/website/public/fleet-pilot/model.mjs";
-test("country settings distinguish Dubai partnership planning from the India pilot", () => {
+test("country settings distinguish Dubai partnership planning from the India service", () => {
   assert.equal(getMarket("IN").currency, "INR");
-  assert.equal(assertBookingMarket("IN").area, "Delhi NCR");
+  assert.equal(assertBookingMarket("IN").area, "India");
   assert.equal(getMarket("AE").currency, "AED");
   assert.equal(getMarket("AE").bookingMode, "partnership-only");
   assert.throws(() => assertBookingMarket("AE"), /not available/);

@@ -96,7 +96,7 @@ test("map area search works when GPS is denied and tile failures preserve the li
   const requests = await prepare(page);
   expect(requests).toHaveLength(0);
   await expect(
-    page.getByText("Map starts in Delhi NCR, not your GPS location.", {
+    page.getByText("Map starts with an India overview, not your GPS location.", {
       exact: false,
     }),
   ).toBeVisible();
@@ -112,8 +112,8 @@ test("map area search works when GPS is denied and tile failures preserve the li
   await expect(
     page.getByText("1 chargers nearby", { exact: true }),
   ).toBeVisible();
-  expect(requests[0].p_lat).toBeCloseTo(28.6139, 3);
-  expect(requests[0].p_lon).toBeCloseTo(77.209, 3);
+  expect(requests[0].p_lat).toBeCloseTo(22.9734, 3);
+  expect(requests[0].p_lon).toBeCloseTo(78.6569, 3);
   await expect(
     page.getByText("Map tiles could not load.", { exact: false }),
   ).toBeVisible();

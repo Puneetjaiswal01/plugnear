@@ -108,7 +108,7 @@ test("Dubai fleet planning marks the region, invalidates stale exports and rejec
   await expect(page.locator("#market-status")).toContainText("Asia/Dubai");
   const downloadEvent = page.waitForEvent("download");
   await page
-    .getByRole("button", { name: "Download your pilot brief", exact: false })
+    .getByRole("button", { name: "Download your fleet brief", exact: false })
     .click();
   const download = await downloadEvent;
   const text = await readFile((await download.path())!, "utf8");
@@ -118,18 +118,18 @@ test("Dubai fleet planning marks the region, invalidates stale exports and rejec
   await page.getByLabel("Planning region", { exact: true }).selectOption("IN");
   await expect(
     page.getByRole("button", {
-      name: "Download your pilot brief",
+      name: "Download your fleet brief",
       exact: false,
     }),
   ).toBeDisabled();
   await page
-    .getByRole("button", { name: "Calculate pilot assumptions", exact: false })
+    .getByRole("button", { name: "Calculate fleet assumptions", exact: false })
     .click();
   await expect(page.locator("#market-status")).toContainText("Asia/Kolkata");
   await page.goto("http://localhost:4175/fleet-pilot/?market=US");
   await expect(
     page.getByRole("button", {
-      name: "Download your pilot brief",
+      name: "Download your fleet brief",
       exact: false,
     }),
   ).toBeDisabled();

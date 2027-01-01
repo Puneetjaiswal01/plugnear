@@ -6,7 +6,7 @@ import { db } from "./client";
 import { Button, Field, Card, s, palette } from "./ui";
 import ChargerMap from "./ChargerMap";
 import type { MapPoint } from "./map-types";
-const delhiNcr = { lat: 28.6139, lon: 77.209 };
+const indiaOverview = { lat: 22.9734, lon: 78.6569 };
 import { type Charger, inr } from "@plugnear/core/domain";
 import { earliestStart, sessionEstimate, indiaTime } from "./session-plan";
 const connectors = ["All", "Type 2", "CCS2", "Bharat AC", "CHAdeMO"];
@@ -17,7 +17,7 @@ function entryConnector() {
 }
 export function Discover({ onHost }: { onHost?: () => void }) {
   const [point, setPoint] = useState<MapPoint | null>(null),
-    [mapCenter, setMapCenter] = useState<MapPoint>(delhiNcr),
+    [mapCenter, setMapCenter] = useState<MapPoint>(indiaOverview),
     [showUserLocation, setShowUserLocation] = useState(false),
     [mapError, setMapError] = useState(""),
     [items, setItems] = useState<Charger[]>([]),
@@ -343,7 +343,7 @@ export function Discover({ onHost }: { onHost?: () => void }) {
       <Text style={s.text}>
         {point
           ? "Blue marks the search location. Move the map to explore another area."
-          : "Map starts in Delhi NCR, not your GPS location. Move it to an area and search, or use the location button above."}
+          : "Map starts with an India overview, not your GPS location. Move it to an area and search, or use the location button above."}
       </Text>
       <View style={{ gap: 10 }}>
         <Pressable
@@ -385,8 +385,8 @@ export function Discover({ onHost }: { onHost?: () => void }) {
         </Text>
       </View>
       <ChargerMap
-        lat={point?.lat ?? delhiNcr.lat}
-        lon={point?.lon ?? delhiNcr.lon}
+        lat={point?.lat ?? indiaOverview.lat}
+        lon={point?.lon ?? indiaOverview.lon}
         chargers={visibleItems}
         selectedId={visibleSelected?.id}
         showSearchLocation={!!point}
@@ -440,7 +440,7 @@ export function Discover({ onHost }: { onHost?: () => void }) {
           <Text style={s.text}>
             No approved chargers match these filters. Try another connector, a
             wider area or turn off Available now only. You have not made a
-            booking or payment. Delhi NCR host recruitment is open.
+            booking or payment. Hosts across India can apply to list a charger.
           </Text>
           {Number(radius) < 100 && (
             <Button
@@ -466,7 +466,7 @@ export function Discover({ onHost }: { onHost?: () => void }) {
                 "https://www.plugnear.in/#pilot-enquiry",
               ).catch(() =>
                 setError(
-                  "Open www.plugnear.in and choose Pilot enquiry to contact the team.",
+                  "Open www.plugnear.in and choose Charging enquiry to contact the team.",
                 ),
               )
             }
@@ -507,7 +507,7 @@ export function Discover({ onHost }: { onHost?: () => void }) {
           </Text>
           <Text style={s.text}>{visibleSelected.address}</Text>
           <Text style={s.text}>
-            Approved listing · host verified for the pilot. This is not a
+            Approved listing · host verification reviewed. This is not a
             guarantee of electrical safety or vehicle compatibility. No
             community reliability score is available.
           </Text>

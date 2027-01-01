@@ -15,7 +15,7 @@ export default function ChargerMap(props: ChargerMapProps) {
     const initial = callbacks.current;
     const m = L.map(container.current, { scrollWheelZoom: false }).setView(
       [initial.lat, initial.lon],
-      12,
+      initial.showSearchLocation ? 12 : 4,
     );
     map.current = m;
     const tiles = L.tileLayer(
@@ -51,7 +51,7 @@ export default function ChargerMap(props: ChargerMapProps) {
   useEffect(() => {
     const m = map.current;
     if (!m) return;
-    m.setView([lat, lon], m.getZoom(), { animate: false });
+    m.setView([lat, lon], showSearchLocation ? Math.max(12, m.getZoom()) : 4, { animate: false });
     callbacks.current.onCenterChange({ lat, lon });
     if (origin.current) {
       m.removeLayer(origin.current);

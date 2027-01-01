@@ -22,7 +22,7 @@ function updateMarket() {
   document.querySelector("#market-status").textContent =
     m.code === "AE"
       ? `Dubai partnership planning · ${m.currency} · ${m.timeZone}. No UAE bookings or payments are available.`
-      : `India pilot planning · ${m.currency} · ${m.timeZone}. Estimates do not reserve capacity.`;
+      : `India fleet planning · ${m.currency} · ${m.timeZone}. Estimates do not reserve capacity.`;
 }
 marketSelect.addEventListener("change", () => {
   updateMarket();

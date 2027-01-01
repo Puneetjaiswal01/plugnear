@@ -18,12 +18,12 @@ export default function ChargerMap({
       {
         latitude: lat,
         longitude: lon,
-        latitudeDelta: 0.12,
-        longitudeDelta: 0.12,
+        latitudeDelta: showSearchLocation ? 0.12 : 30,
+        longitudeDelta: showSearchLocation ? 0.12 : 30,
       },
       250,
     );
-  }, [lat, lon]);
+  }, [lat, lon, showSearchLocation]);
   return (
     <MapView
       ref={map}
@@ -32,8 +32,8 @@ export default function ChargerMap({
       initialRegion={{
         latitude: lat,
         longitude: lon,
-        latitudeDelta: 0.12,
-        longitudeDelta: 0.12,
+        latitudeDelta: showSearchLocation ? 0.12 : 30,
+        longitudeDelta: showSearchLocation ? 0.12 : 30,
       }}
       onRegionChangeComplete={(region) =>
         onCenterChange({ lat: region.latitude, lon: region.longitude })

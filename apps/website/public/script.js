@@ -17,11 +17,11 @@ document.querySelector("#year").textContent = String(new Date().getFullYear());
 const legal = {
   privacy: {
     title: "Your privacy, at a glance.",
-    html: "<p>This public website does not collect payments or include advertising analytics. The pilot enquiry form prepares an email locally; no form details are sent to PlugNear until you send that email using your mail service. The fleet pilot planner runs locally: inputs are not sent to PlugNear, and downloading a brief does not submit an enquiry. It loads fonts from Google Fonts, which receives the information your browser normally sends with that request.</p><p>If you open the early-access app, registration and profile information is handled through the dedicated PlugNear Supabase project hosted in Mumbai. The app requests location permission when you choose to discover or register chargers. Charger listings include the hosting address you submit.</p><p>Do not submit Aadhaar numbers, banking details or payment information through listing descriptions. You can request account deletion through our <a href='/delete-account/'>deletion page</a>; it prepares an email that you must send.</p><p>This notice describes the current early-access experience. Read the <a href='/privacy/'>current privacy policy</a> or <a href='/support/'>contact support</a> for details.</p>",
+    html: "<p>This public website does not collect payments or include advertising analytics. The charging enquiry form prepares an email locally; no form details are sent to PlugNear until you send that email using your mail service. The fleet fleet planner runs locally: inputs are not sent to PlugNear, and downloading a brief does not submit an enquiry. It loads fonts from Google Fonts, which receives the information your browser normally sends with that request.</p><p>If you open the charging app, registration and profile information is handled through the dedicated PlugNear Supabase project hosted in Mumbai. The app requests location permission when you choose to discover or register chargers. Charger listings include the hosting address you submit.</p><p>Do not submit Aadhaar numbers, banking details or payment information through listing descriptions. You can request account deletion through our <a href='/delete-account/'>deletion page</a>; it prepares an email that you must send.</p><p>This notice describes the current charging service. Read the <a href='/privacy/'>current privacy policy</a> or <a href='/support/'>contact support</a> for details.</p>",
   },
   terms: {
-    title: "Pilot terms at a glance.",
-    html: "<p>PlugNear is recruiting pilot hosts in Delhi NCR. Requests depend on approved chargers and verified hosts; this website does not promise available charging at a particular location.</p><p>The pilot supports requests and direct-to-host UPI checkout after host acceptance. Hosts confirm receipt manually; PlugNear does not independently verify transfers, hold funds or provide automatic refunds. Illustrative imagery is not a real charger listing.</p><p>Vehicle compatibility, charger safety, access permission and local requirements must be checked before any charging session. Hosting earnings are not guaranteed.</p><p>Read the <a href='/terms/'>pilot terms</a> and <a href='/support/'>support information</a> for cancellation, refund limitations and dispute help.</p>",
+    title: "Service terms at a glance.",
+    html: "<p>PlugNear welcomes charger hosts across India. Requests depend on approved chargers and verified hosts; this website does not promise available charging at a particular location.</p><p>PlugNear supports requests and direct-to-host UPI checkout after host acceptance. Hosts confirm receipt manually; PlugNear does not independently verify transfers, hold funds or provide automatic refunds. Illustrative imagery is not a real charger listing.</p><p>Vehicle compatibility, charger safety, access permission and local requirements must be checked before any charging session. Hosting earnings are not guaranteed.</p><p>Read the <a href='/terms/'>service terms</a> and <a href='/support/'>support information</a> for cancellation, refund limitations and dispute help.</p>",
   },
 };
 const dialog = document.querySelector("#legal-dialog");
@@ -55,16 +55,16 @@ enquiryForm?.addEventListener("submit", (event) => {
   if (!enquiryForm.reportValidity()) return;
   const data = new FormData(enquiryForm);
   const body = [
-    "PlugNear Delhi NCR pilot enquiry",
+    "PlugNear India-wide platform enquiry",
     "",
     `City or neighbourhood: ${String(data.get("city") || "").trim()}`,
     `Role: ${data.get("role")}`,
     `Vehicle type: ${data.get("vehicle")}`,
     "",
-    "Please contact me about pilot participation. I understand this is an enquiry, not a booking.",
+    "Please contact me about charging services. I understand this is an enquiry, not a booking.",
   ].join("\n");
   const link = document.querySelector("#enquiry-mail");
-  link.href = `mailto:puneetjaiswal@zohomail.in?subject=${encodeURIComponent("PlugNear pilot enquiry")}&body=${encodeURIComponent(body)}`;
+  link.href = `mailto:puneetjaiswal@zohomail.in?subject=${encodeURIComponent("PlugNear charging enquiry")}&body=${encodeURIComponent(body)}`;
   link.hidden = false;
   document.querySelector("#enquiry-status").textContent =
     "Your draft is ready. Open your email draft and send it from your mail app. Nothing has been submitted or added to a waitlist.";

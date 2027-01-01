@@ -38,7 +38,7 @@ test("FAQs and privacy notice are usable", async ({ page }) => {
     .getByText("Can I book and pay for a charge today?", { exact: false })
     .click();
   await expect(
-    page.getByText("The pilot supports requests to verified hosts", {
+    page.getByText("PlugNear supports requests to verified hosts", {
       exact: false,
     }),
   ).toBeVisible();
@@ -50,7 +50,7 @@ test("FAQs and privacy notice are usable", async ({ page }) => {
   await page.keyboard.press("Escape");
   await expect(page.getByRole("dialog")).not.toBeVisible();
 });
-test("early-access app remains reachable under its own route", async ({
+test("charging app remains reachable under its own route", async ({
   page,
 }) => {
   await page.goto("http://localhost:4175");
@@ -61,7 +61,7 @@ test("early-access app remains reachable under its own route", async ({
   ).toBeVisible();
   await expect(
     page.getByText(
-      "Pilot · Direct UPI receipt is confirmed by hosts, not by a bank integration.",
+      "Direct UPI receipt is confirmed by hosts, not by a bank integration.",
     ),
   ).toBeVisible();
 });
@@ -120,7 +120,7 @@ test("search discovery pages have consistent canonical URLs and usable links", a
   const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
     (match) => match[1],
   );
-  expect(urls.length).toBe(10);
+  expect(urls.length).toBe(11);
   for (const url of urls) {
     const path = new URL(url).pathname;
     await page.goto(`http://localhost:4175${path}`);
@@ -135,7 +135,7 @@ test("search discovery pages have consistent canonical URLs and usable links", a
   }
 });
 
-test("homepage anchors resolve and pilot enquiry stays local until email is sent", async ({
+test("homepage anchors resolve and charging enquiry stays local until email is sent", async ({
   page,
 }) => {
   await page.goto("http://localhost:4175/");
@@ -153,7 +153,7 @@ test("homepage anchors resolve and pilot enquiry stays local until email is sent
     .getByRole("link", { name: "Explore PlugNear", exact: false })
     .click();
   await expect(page).toHaveURL(/#early-access$/);
-  await page.getByRole("link", { name: "Pilot enquiry", exact: true }).click();
+  await page.getByRole("link", { name: "Charging enquiry", exact: true }).click();
   const writes: string[] = [];
   page.on("request", (request) => {
     if (request.method() !== "GET") writes.push(request.url());
@@ -299,7 +299,7 @@ test("app with JavaScript disabled explains the requirement and keeps public hel
   }
 });
 
-test("homepage discovery form passes a connector and charging guide explains the pilot boundaries", async ({
+test("homepage discovery form passes a connector and charging guide explains the service boundaries", async ({
   page,
 }) => {
   await page.goto("http://localhost:4175/");

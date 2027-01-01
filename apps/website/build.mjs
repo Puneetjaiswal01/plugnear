@@ -126,6 +126,12 @@ await writeFile(
     {
       cleanUrls: true,
       redirects: [
+        {
+          source: "/:path*",
+          has: [{ type: "host", value: "plugnear.in" }],
+          destination: "https://www.plugnear.in/:path*",
+          permanent: true,
+        },
         { source: "/find", destination: "/app/?mode=find", permanent: false },
         { source: "/host", destination: "/app/?mode=host", permanent: false },
         { source: "/fleet", destination: "/fleet-pilot/", permanent: false },
